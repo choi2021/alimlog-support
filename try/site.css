@@ -1,0 +1,78 @@
+:root{color-scheme:light dark;--paper:#fffaf0;--ink:#212322;--muted:#635d55;--line:#dbd4c6;--yellow:#ffe47a;--accent:#934031;--card:white;font:100%/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#181918;--ink:#fff8e9;--muted:#d0c9bc;--line:#464843;--card:#282926;--accent:#ffa798}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:auto;width:min(90%,69rem);word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em}
+a{color:inherit;text-underline-offset:.23em}
+button,input{font:inherit;color:inherit;letter-spacing:inherit;min-height:2.85rem;border:0;border-radius:1rem}
+button,summary{cursor:pointer}
+button{font-weight:700;padding:.6rem 1rem}
+:focus-visible{outline:3px solid #0086d3;outline-offset:3px}
+header,nav,.logo,footer,.pick,.download,.bar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+header,footer,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:1.1rem 0}
+header a,footer a{min-height:44px;display:flex;align-items:center;text-decoration:none;font-weight:650}
+header a:hover,footer a:hover{text-decoration:underline}
+.logo{font-size:1.32rem;letter-spacing:-.065em;gap:.6rem;font-weight:850}
+nav,footer{font-size:.93rem;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:1.8rem 3rem;padding:3.5rem 4%;align-items:end}
+.stage{grid-column:2;grid-row:1/3;align-self:center;min-width:0}
+.eyebrow{font-weight:750;color:var(--accent);margin:0 0 1rem}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(3.6rem,6vw,5rem);letter-spacing:-.08em;line-height:1.13;font-weight:850}
+em{position:relative;isolation:isolate;font-style:normal}
+em:after{content:'';position:absolute;inset:68% -3% 4%;background:#ffb44980;transform:rotate(-3deg);border-radius:50% 20%;z-index:-1}
+.lead{font-size:1.27rem;margin:1.65rem 0;color:var(--muted);max-width:22rem}
+.pick{gap:.45rem}
+.pick button{border-radius:2rem;border:1px solid var(--line);background:transparent}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.download{align-self:start;gap:.85rem}
+.install,.primary{display:block;background:var(--yellow);color:#22211c;text-decoration:none;padding:.92rem 1.3rem;font-size:1.05rem;font-weight:750;text-align:center;border-radius:1rem}
+.install:hover,.primary:hover{background:#ffd351}
+small,.caption{color:var(--muted);font-size:.91rem}
+.phone{padding:1.5rem;max-width:24rem;min-height:33rem;margin:auto;display:flex;flex-direction:column;color:white;background:#26325a url(night.svg) center/cover;border:.42rem solid #1b1c21;border-radius:2.65rem;box-shadow:0 18px 38px -17px #302c2359}
+.bar{font-weight:700;font-size:.93rem}
+#screen{flex:1;padding:1.1rem 0}
+.clock{text-align:center;font-size:4rem;line-height:1.2;font-weight:600;letter-spacing:-.06em;margin:.25rem 0 1.1rem}
+.notice,.results section{background:#fffdf6;color:#242426;padding:1rem;border-radius:1.25rem}
+.notice small{float:right;color:#68635a}
+.saved,.hint{margin:1rem auto;text-align:center;font-size:.92rem;background:#171934c9;color:#fff;padding:.45rem .8rem;border-radius:1rem;width:fit-content}
+.caption{text-align:center;margin-top:1.25rem}
+.chat{display:grid;gap:.7rem;justify-items:start}
+.chat p{background:white;color:#252523;max-width:94%;padding:.56rem .96rem;border-radius:.15rem 1rem 1rem}
+.chat .own{justify-self:end;background:var(--yellow);border-radius:1rem .15rem 1rem 1rem}
+.chat .gone{color:#625e62;background:#eeedf3}
+.results label{display:block;font-size:1.2rem;font-weight:700}
+input{display:block;width:100%;background:white;color:#222;padding:.75rem;margin:.55rem 0}
+input::placeholder{color:#686868}
+#suggest{background:#24243c;color:#fff;border:1px solid #ffffff78}
+#count{margin:.6rem 0;padding:.45rem;background:#202342e0;border-radius:.6rem}
+.results section{margin-bottom:.5rem}
+.results small{color:#615950}
+mark{background:var(--yellow);color:#221d0e}
+.check,.more{padding:3rem 4%;border-top:1px solid var(--line)}
+h2{letter-spacing:-.055em;font-size:clamp(1.6rem,3vw,2.1rem);line-height:1.3;margin-bottom:1rem}
+.check>p:not(.eyebrow),details p{color:var(--muted);max-width:40rem;margin-bottom:1.3rem}
+details{border-bottom:1px solid var(--line)}
+summary,.more a{font-size:1.1rem;font-weight:650;padding:.95rem 0}
+.more a{display:block}
+footer{border-top:1px solid var(--line);padding:1.6rem 0;justify-content:flex-start}
+footer span{margin-right:auto}
+article{max-width:42rem;margin:3rem auto 5rem}
+article h1{font-size:clamp(2rem,4.4vw,3rem);margin:1rem 0 1.5rem;line-height:1.23}
+article h2{font-size:1.45rem;margin:2rem 0 .65rem}
+article p,article li{font-size:1.1rem;line-height:1.8;margin-bottom:.8rem}
+article .install{margin:2rem 0 1rem}
+article .related{display:block;padding:.8rem 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:1.14rem;font-weight:650}
+article .related:hover{text-decoration:underline}
+article .related small{display:block;font-weight:450}
+@media(prefers-reduced-motion:no-preference){.notice,.chat,.results section{animation:arrive .28s ease-out}@keyframes arrive{from{opacity:.1;transform:translateY(8px)}}}
+@media(max-width:50rem){
+header{gap:.4rem;padding:.65rem 0}nav{gap:.75rem;font-size:.88rem}
+.logo{font-size:1.1rem;gap:.4rem}.logo img{width:32px;height:32px}
+.hero{display:flex;align-items:stretch;flex-direction:column;padding:1.45rem 0 2rem;gap:1.1rem}
+.stage{width:100%}.intro{text-align:center}.intro .eyebrow{display:none}h1{font-size:clamp(2rem,8.5vw,3.5rem)}h1 br{display:none}em{margin-left:.2em}
+.lead{font-size:1rem;margin:.8rem auto}.lead br{display:none}.pick,.download{justify-content:center}.pick button{font-size:.93rem;padding:.5rem .85rem}
+.phone{padding:1.15rem;min-height:25rem;border-radius:2rem;border-width:.33rem}.clock{font-size:3rem;margin:.1rem 0 .95rem}.caption{margin-top:.85rem}.download{width:100%}
+.check,.more{padding:2rem 0}article{margin:2rem auto}.install{width:100%}
+}
+.phone{color-scheme:light}.bar{color:#fff}.notice small,.results small{color:#62594c}
